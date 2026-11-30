@@ -1,0 +1,16 @@
+A cinematic storyboard sheet for a 60-second Lagos ride-hailing film. Nine panels in a 3 by 3 grid, each panel a 16:9 photorealistic film still, separated by thin white gutters on an off-white page. Each panel has a small black number in its top-left corner (1 to 9) and a short caption in clean black sans-serif text under it. Same characters in every panel, drawn consistently:
+TOBI: Nigerian man, 28, dark skin, short black twists, thin moustache, small silver hoop in left ear, just flew home from London.
+ADA: Tobi's cousin, Nigerian woman, 26, braids in a high bun, gold hoop earrings, confident.
+SUNDAY: the driver, Nigerian man, early 40s, short neat beard with grey flecks, clean navy polo shirt, wristwatch, calm warm face.
+THE CAR: a clean dark grey Toyota Corolla with a tidy interior and a phone mounted on the dashboard. No logos anywhere.
+Panels:
+1 caption "London, 6am": grey rainy London flat, Tobi in a black puffer jacket zips a big suitcase while looking at a glowing phone booking screen.
+2 caption "Lagos airport, Door 2": hot bright Lagos airport arrivals exit, touts waving and shouting, Tobi with suitcase squinting in the heat, Sunday standing calmly by the open car door, hand raised in welcome.
+3 caption "11am": inside the car from the front seat looking back, three aunties in matching coral-pink aso-ebi and huge geles squeezed in the back arguing and pointing, Tobi squashed in the middle in a matching coral agbada, Sunday glancing calmly in the rear-view mirror.
+4 caption "3pm": inside the car, a Lagos beach and palm trees through the window, sand on the floor mat, Tobi in sunglasses holding a coconut, leaning forward surprised, Sunday smiling.
+5 caption "8:30pm": inside the car at night, Ada frozen halfway through the back door, eyebrows raised, pointing at Sunday; Tobi relaxed; city lights outside.
+6 caption "3:47am": a Lagos street outside a concert at night, hundreds of people holding glowing phones up like candles, one man shouting into another car's window; in the foreground Tobi and Ada walk through, glitter on their faces, festival wristbands, Ada carrying her heels.
+7 caption "Door shut": inside the warm quiet car, Tobi and Ada slumped and laughing in the back seat; through the rear window the crowd still holds phones up.
+8 caption "4:30am": inside the car crossing a long bridge over a lagoon at blue dawn, Tobi asleep against the window, Sunday's hand turning down the radio.
+9 caption "Dawn": aerial view of a long bridge over the Lagos lagoon at sunrise, one car alone on it, empty sky on the right for a logo.
+Style: warm sodium streetlight, brake-light red, golden morning light, anamorphic film look, natural skin tones, real Lagos texture. No brand names or logos, no other text.
